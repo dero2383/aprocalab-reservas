@@ -4,6 +4,8 @@
 
 🔗 **Ver en vivo:** [aprocalab.com](https://aprocalab.com)
 
+![Vista previa del sistema de reservas en producción](docs/preview.png)
+
 ---
 
 ## Resumen
